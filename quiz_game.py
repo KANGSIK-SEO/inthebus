@@ -137,3 +137,15 @@ class QuizGame:
     def get_quiz_count(self):
         """Get the number of quizzes."""
         return len(self.quizzes)
+
+
+def get_performance_stats(game):
+    """Get performance statistics for the game."""
+    if game.get_quiz_count() == 0:
+        return None
+
+    return {
+        "total_quizzes": game.get_quiz_count(),
+        "best_score": game.get_score(),
+        "best_percentage": (game.get_score() / game.get_quiz_count()) * 100,
+    }
