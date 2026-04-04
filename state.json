@@ -1,0 +1,55 @@
+{
+  "quizzes": [
+    {
+      "question": "아래 숫자가 의미하는 것은 무엇입니까?",
+      "choices": ["4번", "5번", "6번", "7번"],
+      "answer": 2
+    },
+    {
+      "question": "한국 기업의 오늘 거래 흐름 정보는 어디서 확인할 수 있습니까?",
+      "choices": ["한국거래소", "대한민국", "한국신문", "한국신문사"],
+      "answer": 0
+    },
+    {
+      "question": "표준화된 전자 문서 형식(8글자)은 무엇입니까?",
+      "choices": ["Python", "JavaScript", "XML", "API"],
+      "answer": 2
+    },
+    {
+      "question": "Python에서 데이터를 저장하는 가장 기본적인 자료 구조는?",
+      "choices": ["List", "String", "Integer", "Boolean"],
+      "answer": 0
+    },
+    {
+      "question": "다음 중 Git의 기본 명령어가 아닌 것은?",
+      "choices": ["commit", "push", "merge", "delete"],
+      "answer": 3
+    },
+    {
+      "question": "JSON 파일의 기본 인코딩은?",
+      "choices": ["ASCII", "UTF-8", "UTF-16", "ISO-8859-1"],
+      "answer": 1
+    },
+    {
+      "question": "다음 중 O(1) 시간 복잡도를 가지는 것은?",
+      "choices": ["배열 접근", "삽입 정렬", "병합 정렬", "이진 탐색"],
+      "answer": 0
+    },
+    {
+      "question": "컴퓨터의 중앙 처리 장치를 나타내는 약자는?",
+      "choices": ["GPU", "CPU", "RAM", "SSD"],
+      "answer": 1
+    },
+    {
+      "question": "관계형 데이터베이스에서 테이블의 행(row)을 의미하는 용어는?",
+      "choices": ["칼럼", "필드", "레코드", "키"],
+      "answer": 2
+    },
+    {
+      "question": "버전 관리 시스템 Git을 만든 사람은?",
+      "choices": ["린우스 토발즈", "리누스 토르발즈", "라이너스 토르발드", "라이너스 토발즈"],
+      "answer": 1
+    }
+  ],
+  "best_score": 0
+}
