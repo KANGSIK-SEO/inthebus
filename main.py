@@ -71,7 +71,12 @@ def initialize_sample_quizzes(game):
     # Quiz 10: Software Development Quiz
     game.add_quiz(
         "버전 관리 시스템 Git을 만든 사람은?",
-        ["린우스 토발즈", "리누스 토르발즈", "라이너스 토르발드", "라이너스 토발즈"],
+        [
+            "린우스 토발즈",
+            "리누스 토르발즈",
+            "라이너스 토르발드",
+            "라이너스 토발즈",
+        ],
         1,  # Answer: 리누스 토르발즈 (index 1)
     )
 
@@ -87,21 +92,23 @@ def main():
         game.save_state()
 
     while True:
-        print("\n" + "="*50)
+        print("\n" + "=" * 50)
         print("🎮 Quiz Game Menu")
-        print("="*50)
+        print("=" * 50)
         print("1. Start Quiz Game")
         print("2. View Best Score")
         print("3. View All Quizzes")
         print("4. Exit")
-        print("="*50)
+        print("=" * 50)
 
         choice = input("Choose an option (1-4): ").strip()
 
         if choice == "1":
             game.start_game()
         elif choice == "2":
-            print(f"\n🏆 Best Score: {game.get_score()}/{game.get_quiz_count()}")
+            print(
+                f"\n🏆 Best Score: {game.get_score()}/{game.get_quiz_count()}"
+            )
         elif choice == "3":
             print(f"\n📋 Total Quizzes: {game.get_quiz_count()}")
             for i, quiz in enumerate(game.quizzes, 1):

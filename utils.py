@@ -31,7 +31,9 @@ def get_user_input(prompt, valid_options=None):
             continue
 
         if valid_options and user_input not in valid_options:
-            print(f"❌ Invalid input! Valid options: {', '.join(valid_options)}")
+            print(
+                f"❌ Invalid input! Valid options: {', '.join(valid_options)}"
+            )
             continue
 
         return user_input

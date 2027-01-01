@@ -2,6 +2,7 @@
 
 import json
 import os
+
 from quiz import Quiz
 
 
@@ -36,12 +37,12 @@ class QuizGame:
             return False
 
         self.current_score = 0
-        print(f"\n{'='*50}")
-        print(f"🎮 Welcome to Quiz Game!")
-        print(f"{'='*50}")
+        print(f"\n{'=' * 50}")
+        print("🎮 Welcome to Quiz Game!")
+        print(f"{'=' * 50}")
         print(f"Total quizzes: {len(self.quizzes)}")
         print(f"Current best score: {self.best_score}/{len(self.quizzes)}")
-        print(f"{'='*50}\n")
+        print(f"{'=' * 50}\n")
 
         for idx, quiz in enumerate(self.quizzes, 1):
             print(f"[Question {idx}/{len(self.quizzes)}]")
@@ -57,36 +58,40 @@ class QuizGame:
 
                     choice_idx = int(user_answer) - 1
                     if choice_idx < 0 or choice_idx >= len(quiz.choices):
-                        print(f"❌ Please enter a number between 1 and {len(quiz.choices)}")
+                        print(
+                            f"❌ Please enter a number between 1 and {len(quiz.choices)}"
+                        )
                         continue
 
                     break
                 except ValueError:
-                    print(f"❌ Invalid input! Please enter a number.")
+                    print("❌ Invalid input! Please enter a number.")
 
             if quiz.is_correct(user_answer):
                 print("✅ Correct!")
                 self.current_score += 1
             else:
-                print(f"❌ Wrong! The correct answer is: {quiz.get_answer_text()}")
+                print(
+                    f"❌ Wrong! The correct answer is: {quiz.get_answer_text()}"
+                )
 
         self.end_game()
         return True
 
     def end_game(self):
         """End the game session and update best score."""
-        print(f"\n{'='*50}")
-        print(f"🏁 Game Over!")
-        print(f"{'='*50}")
+        print(f"\n{'=' * 50}")
+        print("🏁 Game Over!")
+        print(f"{'=' * 50}")
         print(f"Your score: {self.current_score}/{len(self.quizzes)}")
 
         if self.current_score > self.best_score:
             self.best_score = self.current_score
-            print(f"🎉 New best score!")
+            print("🎉 New best score!")
         else:
             print(f"Best score: {self.best_score}/{len(self.quizzes)}")
 
-        print(f"{'='*50}\n")
+        print(f"{'=' * 50}\n")
         self.save_state()
 
     def save_state(self):
@@ -122,7 +127,9 @@ class QuizGame:
 
             for quiz_data in data.get("quizzes", []):
                 self.add_quiz(
-                    quiz_data["question"], quiz_data["choices"], quiz_data["answer"]
+                    quiz_data["question"],
+                    quiz_data["choices"],
+                    quiz_data["answer"],
                 )
 
             self.best_score = data.get("best_score", 0)
