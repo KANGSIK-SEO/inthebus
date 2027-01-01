@@ -59,7 +59,8 @@ class QuizGame:
                     choice_idx = int(user_answer) - 1
                     if choice_idx < 0 or choice_idx >= len(quiz.choices):
                         print(
-                            f"❌ Please enter a number between 1 and {len(quiz.choices)}"
+                            "❌ Please enter a number between "
+                            f"1 and {len(quiz.choices)}"
                         )
                         continue
 
@@ -72,7 +73,8 @@ class QuizGame:
                 self.current_score += 1
             else:
                 print(
-                    f"❌ Wrong! The correct answer is: {quiz.get_answer_text()}"
+                    "❌ Wrong! The correct answer is: "
+                    f"{quiz.get_answer_text()}"
                 )
 
         self.end_game()

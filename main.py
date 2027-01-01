@@ -82,7 +82,7 @@ def initialize_sample_quizzes(game):
 
 
 def main():
-    """Main function to run the Quiz Game."""
+    """Run the Quiz Game menu loop."""
     game = QuizGame()
 
     # If no quizzes are loaded from state, initialize with samples
